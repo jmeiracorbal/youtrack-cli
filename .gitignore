@@ -1,0 +1,23 @@
+# python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# logs
+logs
+
+# data
+exports/
+!exports/.gitkeep
+
+# editors
+.cursor
+
+# virtual environments
+.venv
+
+# environment
+.env

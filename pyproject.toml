@@ -1,0 +1,22 @@
+[project]
+name = "youtrack-cli"
+version = "0.1.0"
+description = "CLI para YouTrack: proyectos, timesheet y más."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "python-dotenv>=1.2.1",
+    "typer>=0.21.1",
+    "youtrack-sdk>=1.0.202509091024",
+]
+
+[project.scripts]
+youtrack-cli = "youtrack.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
